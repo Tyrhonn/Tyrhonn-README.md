@@ -72,7 +72,7 @@ class TiHon {
 
 <p align="center">
 
-> "No Care. No fare."
+> "No Care. No fear."
 
 </p>
 
