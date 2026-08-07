@@ -1,8 +1,14 @@
 <h1 align="center"> 🌸 Welcome to tyrhon's 🌸
 
+<!--
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=Graph+Theory+Lover+💚;Competitive+Programmer+🌸;Cute+but+Deadly+at+Algorithms+✨;Welcome+to+my+GitHub+🐱" />
 </p>
+-->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=King 👑✨;Welcome+to+my+GitHub+🐱" />
+</p>
+
 
 <p align="center">
   <img src="https://media.tenor.com/2roX3uxz_68AAAAC/cat-space.gif" width="220"/>
@@ -10,6 +16,7 @@
 
 ## 🌸 About Me
 
+<!--
 ```cpp
 class TiHon {
     string major = "Computer Science";
@@ -18,7 +25,7 @@ class TiHon {
     string current_focus = "Competitive Programming";
 };
 ```
-
+-->
 ---
 
 ## 🌿 Tech Stack
@@ -58,6 +65,7 @@ class TiHon {
   <img src="https://leetcard.jacoblin.cool/tyrhon?theme=dark&font=Baloo&ext=heatmap"/>
 </p>
 
+<!--
 ---
 
 ## 🎀 Profile Views
@@ -65,6 +73,7 @@ class TiHon {
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Cutie+Visitors&color=ff69b4&style=for-the-badge"/>
 </p>
+-->
 
 ---
 
